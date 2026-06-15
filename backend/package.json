@@ -1,0 +1,24 @@
+{
+  "name": "trello-board",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/dheeRajKD121/trello-board.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/dheeRajKD121/trello-board/issues"
+  },
+  "homepage": "https://github.com/dheeRajKD121/trello-board#readme",
+  "description": "",
+  "dependencies": {
+    "express": "^5.2.1",
+    "jsonwebtoken": "^9.0.3"
+  }
+}
